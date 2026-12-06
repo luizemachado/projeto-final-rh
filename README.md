@@ -14,7 +14,7 @@ Estudar os dados de Recursos Humanos da empresa (esquema **HR** do [FreeSQL](htt
 ## 🧱 Tabelas usadas
 
 | Tabela | O que guarda | Liga com | Fato ou dimensão
-|---|---|---|
+| -- | -- | -- | -- |
 | `HR.EMPLOYEES` | Funcionários: nome, data de contratação, salário, comissão | `HR.DEPARTMENTS` (department_id), `HR.JOBS` (job_id) | Fato |
 | `HR.DEPARTMENTS` | Departamentos e onde ficam | `HR.LOCATIONS` (location_id) | DImensão |
 | `HR.JOBS` | Cargos, com o salário mínimo e máximo previsto | Referenciada por `HR.EMPLOYEES` (job_id) | DImensão |
