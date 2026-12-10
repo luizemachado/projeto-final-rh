@@ -86,9 +86,9 @@ ORDER BY r.region_name,
     c.country_name,
     l.city,
     e.salary DESC;
--- ---------------------------------------------------------------------
--- Consultas de conferência (opcionais, ajudam a explicar no vídeo)
--- ---------------------------------------------------------------------
+-- -------------------------
+-- Consultas de conferência
+-- -------------------------
 -- Quantos funcionários existem no total? (compare com as linhas dos CSVs)
 -- SELECT COUNT(*) FROM hr.employees;
 -- Quem está sem departamento? (é por isso que usamos LEFT JOIN)
